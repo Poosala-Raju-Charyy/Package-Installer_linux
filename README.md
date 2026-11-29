@@ -1,5 +1,7 @@
 #Full source code is generated and owned by Developer - Poosala Raju Chary. Free to Distribute under GNU General Public license. :)
 
+Support Developer: [https://buymeacoffee.com/poosalaraju](https://buymeacoffee.com/poosalaraju)
+
 # Universal Package Installer
 
 A cross-platform Python/Tkinter GUI for installing packages on Linux distributions and macOS.
@@ -40,8 +42,6 @@ sudo dnf install python3-tkinter
 # Arch
 sudo pacman -S tk
 ```
-
-Support Developer: buymeacoffee.com/poosalaraju
 
 
 
