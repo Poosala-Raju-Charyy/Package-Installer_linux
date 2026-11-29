@@ -1,4 +1,4 @@
-#Full source is generated and owned by Developer - Poosala Raju Chary. Free to Distribute under GNU General Public license. :)
+#Full source code is generated and owned by Developer - Poosala Raju Chary. Free to Distribute under GNU General Public license. :)
 
 # Universal Package Installer
 
