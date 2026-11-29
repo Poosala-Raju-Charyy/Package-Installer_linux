@@ -1,3 +1,5 @@
+#Full source is generated and owned by Developer - Poosala Raju Chary. Free to Distribute under GNU General Public license. :)
+
 # Universal Package Installer
 
 A cross-platform Python/Tkinter GUI for installing packages on Linux distributions and macOS.
