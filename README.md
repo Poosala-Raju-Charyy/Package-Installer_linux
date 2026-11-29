@@ -40,3 +40,16 @@ sudo dnf install python3-tkinter
 # Arch
 sudo pacman -S tk
 ```
+
+Support Developer: buymeacoffee.com/poosalaraju
+
+
+
+
+
+
+
+
+
+
+
